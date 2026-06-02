@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Maruf 👋
 
-<!--
-**MARUF-RED-07/MARUF-RED-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ⚡ Electrical and Electronic Engineering Student | Robotics Developer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📋 [ WHOAMI ]
+```text
+┌──────────────────────────────────────────────────────────┐
+│  NAME     : Md Abdullah Al Maruf                         │
+│  LOCATION : Dhaka, Bangladesh                            │
+│  ROLE     : Hardware Design & Robotics Developer         │
+│  FOCUS    : Embedded Systems, PCB Design & Automation    │
+└──────────────────────────────────────────────────────────┘
+🛠️ [ TECH STACK ]
+💻 Languages & Dev Tools
+🔌 Hardware & Simulation Tools
+📊 [ GITHUB STATS ]
+💾 Saving Changes
